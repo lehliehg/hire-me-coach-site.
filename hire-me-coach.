@@ -1,0 +1,89 @@
+import React from "react";
+import { Calendar, FileText, Search, Mic, CheckCircle2, ChevronRight } from "lucide-react";
+
+const COLORS = {
+  blue: "#1B4A61",
+  green: "#71A937",
+  orange: "#F29F05",
+  ink: "#0f172a",
+  paper: "#ffffff",
+};
+
+const services = [
+  {
+    id: 1,
+    slug: "resume",
+    title: "CareerSpring Resume Makeover",
+    blurb:
+      "Transform your resume into a polished, professional document that gets noticed by recruiters. We’ll optimize your experience, highlight your strengths, and tailor your resume to your target roles. Includes formatting, keyword optimization, and personalized guidance.",
+    duration: "60–90 minutes (one session)",
+    price: "$150",
+    oneLiner:
+      "Turn your resume into a recruiter magnet and land the opportunities you deserve.",
+    icon: FileText,
+    accent: COLORS.orange,
+  },
+  {
+    id: 2,
+    slug: "job-match",
+    title: "CareerSpring Job Match",
+    blurb:
+      "Stop scrolling endlessly—let us help you find the best job opportunities for your skills and goals. We provide curated listings, application strategies, and insider tips to increase your chances of landing interviews. Includes a follow-up review of applications.",
+    duration: "60 minutes (one session)",
+    price: "$100",
+    oneLiner:
+      "Stop searching—start applying with curated job listings tailored to you.",
+    icon: Search,
+    accent: COLORS.green,
+  },
+  {
+    id: 3,
+    slug: "interview",
+    title: "CareerSpring Interview Prep",
+    blurb:
+      "Walk into your next interview with confidence. We provide mock interviews, feedback on answers, guidance on body language, and strategies to answer tough questions with ease. Perfect for entry-level or experienced professionals.",
+    duration: "60–75 minutes (one session)",
+    price: "$125",
+    oneLiner:
+      "Walk into every interview confident, prepared, and ready to impress.",
+    icon: Mic,
+    accent: COLORS.blue,
+  },
+];
+
+const bundle = {
+  title: "CareerSpring Complete Launch Package",
+  oneLiner:
+    "All-in-one career boost: resume, job search, and interview prep to launch your next opportunity.",
+  price: "$325 (saves $50)",
+};
+
+export default function App() {
+  return (
+    <div className=\"min-h-screen bg-[var(--paper)] text-[var(--ink)]\" style={{
+      ['--blue' as any]: COLORS.blue,
+      ['--green' as any]: COLORS.green,
+      ['--orange' as any]: COLORS.orange,
+      ['--ink' as any]: COLORS.ink,
+      ['--paper' as any]: COLORS.paper,
+    }}>
+      <header className=\"sticky top-0 z-30 bg-[var(--paper)]/95 backdrop-blur border-b border-slate-200\">
+        <div className=\"max-w-6xl mx-auto px-4 py-3 flex items-center justify-between\">
+          <div className=\"flex items-center gap-3\">
+            <div className=\"w-9 h-9 rounded-xl grid place-items-center\" style={{ background: COLORS.blue }}>
+              <Calendar size={18} color=\"#fff\" />
+            </div>
+            <div>
+              <p className=\"font-semibold tracking-wide text-slate-900\">Hire Me Coach</p>
+              <p className=\"text-xs text-slate-500 -mt-0.5\">CareerSpring Services</p>
+            </div>
+          </div>
+          <nav className=\"hidden sm:flex items-center gap-6 text-sm\">
+            <a href=\"#services\" className=\"hover:text-[var(--blue)]\">Services</a>
+            <a href=\"#bundle\" className=\"hover:text-[var(--blue)]\">Bundle</a>
+            <a href=\"#book\" className=\"hover:text-[var(--blue)]\">Book</a>
+          </nav>
+          <a
+            href=\"#book\"
+            className=\"inline-flex items-center gap-2 px-4 py-2 rounded-xl text-white font-medium\"
+            style={{ background: COLORS.blue
