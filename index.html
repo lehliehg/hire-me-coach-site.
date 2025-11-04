@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hire Me Coach · CareerSpring Services</title>
+  <meta name="description" content="Resume Makeover, Job Match, and Interview Prep. Book your session in minutes." />
+  <style>
+    :root{
+      --blue:#1B4A61; --green:#71A937; --orange:#F29F05;
+      --ink:#0f172a; --paper:#ffffff; --muted:#64748b; --line:#e2e8f0;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1120px;margin:0 auto;padding:0 16px}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1rem;border-radius:12px;font-weight:600}
+    .btn-primary{background:var(--blue);color:#fff}
+    .btn-green{background:var(--green);color:#fff}
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;gap:24px}
+    .hero{padding:64px 0}
+    h1{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 12px}
+    p.lead{color:var(--muted);margin:0 0 16px}
+    .check{display:inline-flex;align-items:center;gap:.5rem;color:var(--muted);font-size:14px}
+    .stack{display:grid;gap:24px}
+    @media(min-width:900px){.grid-2{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}}
+    .card{border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 2px 10px rgba(10,37,64,.04)}
+    .card-pad{padding:20px}
+    .band{padding:56px 0;background:#f8fafc;border-block:1px solid var(--line)}
+    .services{display:grid;gap:18px}
+    @media(min-width:900px){.services{grid-template-columns:repeat(3,1fr)}}
+    .tile{display:flex;flex-direction:column;height:100%;overflow:hidden}
+    .tile-head{display:flex;align-items:center;gap:12px;padding:16px}
+    .pill{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:14px;font-weight:700}
+    .tile-body{padding:16px;display:flex;flex-direction:column;gap:12px}
+    .muted{color:var(--muted);font-size:14px}
+    dl{margin:0;font-size:14px}
+    dt{color:var(--muted)} dd{margin:0;font-weight:600}
+    .tile-foot{padding:16px;margin-top:auto}
+    .bundle{padding:24px}
+    .bundle-top{background:var(--blue);color:#fff;padding:24px}
+    .colors{display:flex;gap:10px}
+    .dot{width:12px;height:12px;border-radius:999px;display:inline-block}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+    /* simple icons */
+    .i{width:18px;height:18px;display:inline-block;border-radius:4px}
+    .i-file{background:linear-gradient(135deg,#1b4a61,#2b6b8a)}
+    .i-search{background:linear-gradient(135deg,#71a937,#8bd04b)}
+    .i-mic{background:linear-gradient(135deg,#f29f05,#f6b94a)}
+    /* helpers */
+    .row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .row.wrap{flex-wrap:wrap}
+    iframe{border:0;width:100%}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container row">
+      <div class="row" style="gap:12px;padding:12px 0">
+        <div class="pill" style="background:var(--blue);width:36px;height:36px;border-radius:12px;display:grid;place-items:center;">📅</div>
+        <div>
+          <div style="font-weight:700">Hire Me Coach</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:-2px">CareerSpring Services</div>
+        </div>
+      </div>
+      <nav class="nav" style="display:none">@</nav>
+      <a class="btn btn-primary" href="#book">Book Now →</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container grid-2">
+      <div>
+        <h1>Polish your resume. Target the right roles. <span style="color:var(--blue)">Nail the interview.</span></h1>
+        <p class="lead">One streamlined page. Three powerful services. Book a session in minutes and move your career forward.</p>
+        <div class="row wrap" style="gap:12px;margin:18px 0">
+          <a class="btn" style="border:1px solid var(--line);border-radius:12px" href="#services">Explore Services</a>
+          <a class="btn btn-green" href="#book">Book a Session</a>
+        </div>
+        <div class="check">✅ No fluff—just expert, recruiter-level coaching.</div>
+      </div>
+
+      <div class="card card-pad">
+        <h3 style="margin:0 0 10px">What you get</h3>
+        <ul style="margin:0;padding-left:18px;color:var(--muted);line-height:1.6">
+          <li>ATS-optimized documents & strategy</li>
+          <li>Targeted job search game-plan</li>
+          <li>Real mock interviews & feedback</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="band">
+    <div class="container">
+      <h2 style="margin:0 0 6px">Services</h2>
+      <p class="muted" style="margin:0 0 18px">Pick what you need today—each session is focused and results-driven.</p>
+
+      <div class="services">
+        <!-- Resume -->
+        <article class="card tile">
+          <div class="tile-head" style="background:rgba(242,159,5,.08)">
+            <span class="pill" style="background:var(--orange)"><span class="i i-file"></span></span>
+            <h3 style="margin:0">CareerSpring Resume Makeover</h3>
+          </div>
+          <div class="tile-body">
+            <p class="muted">Transform your resume into a polished, professional document that gets noticed by recruiters. We’ll optimize your experience, highlight your strengths, and tailor your resume to your target roles. Includes formatting, keyword optimization, and personalized guidance.</p>
+            <dl>
+              <div class="row" style="padding:6px 0;border-bottom:1px solid var(--line)">
+                <dt>Hours/Duration</dt><dd>60–90 minutes (one session)</dd>
+              </div>
+              <div class="row" style="padding:6px 0">
+                <dt>Price</dt><dd>$150</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="tile-foot">
+            <p class="muted" style="font-style:italic">“Turn your resume into a recruiter magnet and land the opportunities you deserve.”</p>
+            <a class="btn btn-primary" style="width:100%;justify-content:center" href="#book">Book this service</a>
+          </div>
+        </article>
+
+        <!-- Job Match -->
+        <article class="card tile">
+          <div class="tile-head" style="background:rgba(113,169,55,.10)">
+            <span class="pill" style="background:var(--green)"><span class="i i-search"></span></span>
+            <h3 style="margin:0">CareerSpring Job Match</h3>
+          </div>
+          <div class="tile-body">
+            <p class="muted">Stop scrolling endlessly—let us help you find the best job opportunities for your skills and goals. We provide curated listings, application strategies, and insider tips to increase your chances of landing interviews. Includes a follow-up review of applications.</p>
+            <dl>
+              <div class="row" style="padding:6px 0;border-bottom:1px solid var(--line)">
+                <dt>Hours/Duration</dt><dd>60 minutes (one session)</dd>
+              </div>
+              <div class="row" style="padding:6px 0">
+                <dt>Price</dt><dd>$100</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="tile-foot">
+            <p class="muted" style="font-style:italic">“Stop searching—start applying with curated job listings tailored to you.”</p>
+            <a class="btn btn-primary" style="width:100%;justify-content:center" href="#book">Book this service</a>
+          </div>
+        </article>
+
+        <!-- Interview Prep -->
+        <article class="card tile">
+          <div class="tile-head" style="background:rgba(27,74,97,.10)">
+            <span class="pill" style="background:var(--blue)"><span class="i i-mic"></span></span>
+            <h3 style="margin:0">CareerSpring Interview Prep</h3>
+          </div>
+          <div class="tile-body">
+            <p class="muted">Walk into your next interview with confidence. We provide mock interviews, feedback on answers, guidance on body language, and strategies to answer tough questions with ease. Perfect for entry-level or experienced professionals.</p>
+            <dl>
+              <div class="row" style="padding:6px 0;border-bottom:1px solid var(--line)">
+                <dt>Hours/Duration</dt><dd>60–75 minutes (one session)</dd>
+              </div>
+              <div class="row" style="padding:6px 0">
+                <dt>Price</dt><dd>$125</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="tile-foot">
+            <p class="muted" style="font-style:italic">“Walk into every interview confident, prepared, and ready to impress.”</p>
+            <a class="btn btn-primary" style="width:100%;justify-content:center" href="#book">Book this service</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bundle -->
+  <section id="bundle" class="container card bundle" style="margin:28px auto">
+    <div class="bundle-top">
+      <h2 style="margin:0 0 6px">CareerSpring Complete Launch Package</h2>
+      <p style="margin:0;opacity:.9">All-in-one career boost: resume, job search, and interview prep to launch your next opportunity.</p>
+    </div>
+    <div class="row wrap" style="gap:18px;padding:18px">
+      <ul class="muted" style="margin:0;padding-left:18px;line-height:1.8">
+        <li>Resume Makeover</li>
+        <li>Job Match</li>
+        <li>Interview Prep</li>
+      </ul>
+      <div style="margin-left:auto;text-align:right">
+        <div class="muted" style="font-size:12px">Special Price</div>
+        <div style="font-weight:800;font-size:28px;color:var(--ink)">$325 (saves $50)</div>
+        <a class="btn btn-green" href="#book" style="margin-top:8px">Book the bundle →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section id="book" class="band" style="background:#f8fafc">
+    <div class="container">
+      <h2 style="margin:0 0 8px">Book Your Session</h2>
+      <p class="muted" style="margin:0 0 16px">Choose a time that works for you. If the embed doesn’t load, use the button to open Calendly in a new tab.</p>
+
+      <div class="row wrap" style="gap:12px;margin-bottom:12px">
+        <a class="btn btn-primary" href="https://calendly.com/your-handle/intro-call" target="_blank" rel="noreferrer">Open Calendly</a>
+        <span class="muted" style="font-size:12px">← Replace with your link</span>
+      </div>
+
+      <div class="card">
+        <iframe
+          title="Calendly"
+          src="https://calendly.com/your-handle/intro-call?hide_gdpr_banner=1"
+          style="height:700px"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container row">
+      <div>© <span id="y"></span> Hire Me Coach · Designed with the CareerSpring palette</div>
+      <div class="colors">
+        <span class="dot" style="background:var(--blue)"></span>
+        <span class="dot" style="background:var(--green)"></span>
+        <span class="dot" style="background:var(--orange)"></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
